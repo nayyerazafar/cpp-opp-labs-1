@@ -1,2 +1,3 @@
 # cpp-opp-labs-1
-c++opp practice examples and small projects
+this is my first github repository
+
